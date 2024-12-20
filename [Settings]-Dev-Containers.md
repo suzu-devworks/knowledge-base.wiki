@@ -17,7 +17,7 @@ ControlCe 591 akira   10u  IPv4 0xdf59e5f5ee938f1d      0t0  TCP *:commplex-main
 ControlCe 591 akira   11u  IPv6 0x86f831f7b79a8621      0t0  TCP *:commplex-main (LISTEN)
 ```
 
-### Empty reply from server
+### Empty reply from server before connecting to nginx
 
 ```shell
 curl http://localhost:80
@@ -43,4 +43,28 @@ ESET Cyber security を使用している場合ファイアーウォールに阻
 設定 > ファイアーウォール > アプリケーションルール
 
 <img width="484" alt="Adding Docker to Application Rules" src="https://github.com/user-attachments/assets/8f3a781f-3f6a-4bc6-95f7-f64928ea1168" />
+
+### Empty reply from server before connecting to Flask (app server?)
+
+```shell
+curl -v http://localhost:5001
+```
+
+```console
+ ...
+* Trying [::1]:5001...
+* connect to ::1 port 5001 from ::1 port 54675 failed: Connection refused
+* Trying 127.0.0.1:5001...
+* Connected to localhost (127.0.0.1) port 5001
+ ...
+
+curl: (52) Empty reply from server
+```
+
+こんどは ESET Cyber security のアプリケーションルールへ Code.app を追加する必要があるようです。
+
+設定 > ファイアーウォール > アプリケーションルール
+
+<img width="477" alt="Adding VSCode to Application Rules" src="https://github.com/user-attachments/assets/3b0e3c80-c1a1-4ebe-a7fd-ccb8593c003c" />
+
 
