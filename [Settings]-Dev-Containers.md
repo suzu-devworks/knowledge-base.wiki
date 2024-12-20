@@ -1,10 +1,11 @@
-# VSCode Dev Containers setting
+# VSCode Dev Containers 設定
 
 ## Troubleshooting
 
-### Mac cannot connect to TCP port=5000
+### macOS では TCP port=5000 に接続できない
 
-It seems to be in use on macOS Sequoia 15.1.1, let's try something else.
+macOS Sequoia 15.1.1 で使用されているようです。
+他を当たりましょう。
 
 ```shell
 lsof -i:5000
