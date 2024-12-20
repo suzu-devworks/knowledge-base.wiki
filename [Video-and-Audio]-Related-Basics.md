@@ -1,9 +1,6 @@
-# Video and Audio
+# Audio/Video まわりの基礎知識
 
-## Audio/Video まわりの基礎知識
-
-
-### コンテナフォーマット （container format）
+## コンテナフォーマット （container format）
 
 > デジタル分野におけるコンテナフォーマットは複数の個別データを単一ファイル（コンテナ）へ格納する規格（フォーマット）である。
 - [wikipedia ...](https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
@@ -31,7 +28,7 @@
 | AAC | `.aac`,`.m4a`,`mp4` | Advanced Audio Coding           | ISO/IEC                 |
 
 
-### コーデック (Codec)
+## コーデック (Codec)
 
 > コーデック (Codec) は、符号化方式を使ってデータのエンコード（符号化）とデコード（復号）を双方向にできる装置やソフトウェアなどのこと。 また、そのためのアルゴリズムを指す用語としても使われている。
 - [wikipedia ...](https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%83%83%E3%82%AF)
