@@ -19,7 +19,26 @@ ControlCe 591 akira   11u  IPv6 0x86f831f7b79a8621      0t0  TCP *:commplex-main
 
 ### Empty reply from server
 
-ESET Cyber security を使用している場合、ファイアーウォールに阻まれます。
+```shell
+curl http://localhost:80
+```
+
+```console
+curl: (52) Empty reply from server
+```
+
+SSLでは別のエラーになる
+
+```shell
+curl https://localhost:443 
+```
+
+```console
+curl: (35) Recv failure: Connection reset by peer
+```
+
+ESET Cyber security を使用している場合ファイアーウォールに阻まれまれるようです。  
+アプリケーションルールへ Docker.app を追加する必要があるようです。
 
 設定 > ファイアーウォール > アプリケーションルール
 
