@@ -19,9 +19,17 @@ Configuration macOS Ventura (13.1) for Apple silicon
 
 ### キーボード
 
-うざいのでライブ変換はOFF
+英数字の連続入力（長押し）が効かない
 
-- システム環境設定 > キーボード > テキスト入力 入力ソース 編集 > 日本語 > ライブ変換
+```shell
+defaults write -g ApplePressAndHoldEnabled -bool false
+```
+
+実行後再起動すること
+
+~~うざいのでライブ変換はOFF~~
+
+- ~~システム環境設定 > キーボード > テキスト入力 入力ソース 編集 > 日本語 > ライブ変換~~
 
 ### マウス
 
