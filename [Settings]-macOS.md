@@ -19,7 +19,7 @@ Configuration macOS Ventura (13.1) for Apple silicon
 
 ### キーボード
 
-英数字の連続入力（長押し）が効かない
+英数字の連続入力（長押し）が効かない (15.1)
 
 ```shell
 defaults write -g ApplePressAndHoldEnabled -bool false
